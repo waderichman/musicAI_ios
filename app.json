@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "PhotoSong",
+    "slug": "photosong",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "photosong",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.photosong.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "PhotoSong uses your photo to create a song inspired by it."
+      }
+    },
+    "android": {
+      "package": "com.photosong.app"
+    },
+    "extra": {
+      "apiBase": ""
+    }
+  }
+}
